@@ -45,4 +45,4 @@ These are teaching heuristics, not a replacement for an IDS like Snort or Surica
 - **Tests build packets in memory** so they run anywhere.
 
 ## Ideas to extend
-GeoIP lookup of public IPs, live protocol chart, TLS SNI extraction, DHCP/mDNS decoding, a simple web dashboard.
+GeoIP lookup of public IPs, live protocol chart, TLS SNI extraction, DHCP/mDNS decoding, a simple web dashboard. Open to more ideas 
